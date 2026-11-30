@@ -1,11 +1,23 @@
 # Fetch User
 
 ## Задача
-Запрос пользователя по id с обработкой ошибок.
+`getUser(id)`: запрос к API, вернуть данные, обработать ошибки.
 
-## Идея
-`await fetch` → проверить `ok` → `json()` → try/catch/finally.
+## Как решать
+
+1. `try { ... } catch { ... } finally { ... }`
+2. `const response = await fetch(url)`
+3. Если `!response.ok` → `throw new Error(...)` (fetch сам по себе 404 не кидает!)
+4. `const data = await response.json()`
+5. `return data`
+6. В catch — залогировать / вернуть null
+7. finally — «запрос завершён» (опционально)
+
+## Пример на пальцах
+
+id=1 → ok → объект пользователя.  
+id=999 / сеть упала → catch → null + лог.
 
 ## Подводные камни
-- `fetch` не кидает на 404 — нужен `response.ok`.
-- Сеть/CORS — отдельный catch.
+- `response.ok` обязателен.
+- Два await: на fetch и на json().

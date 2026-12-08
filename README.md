@@ -29,6 +29,7 @@
 | Flatten (1 level) | [flatten](js/arrays/flatten/) |
 | Set intersection / difference | [set-intersection-difference](js/arrays/set-intersection-difference/) |
 | Unique + sum + parity | [unique-sum-group-parity](js/arrays/unique-sum-group-parity/) |
+| Is similar (arrays match) | [is-similar](js/arrays/is-similar/) |
 
 ### strings/
 | Задача | Папка |
@@ -85,6 +86,7 @@
 - [valid-anagram](algorithms/hash-map/valid-anagram/)
 - [single-number](algorithms/hash-map/single-number/)
 - [count-words](algorithms/hash-map/count-words/)
+- [sort-tickets](algorithms/hash-map/sort-tickets/)
 
 ### two-pointers/
 - [move-zeroes](algorithms/two-pointers/move-zeroes/)
